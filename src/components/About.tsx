@@ -11,9 +11,11 @@ const productSkills = [
 
 const technicalSkills = [
   "Python",
+  "Java",
   "SQL",
   "React",
   "APIs",
+  "Database fundamentals",
   "GenAI prototyping",
 ];
 

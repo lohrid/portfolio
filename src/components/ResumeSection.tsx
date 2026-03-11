@@ -21,13 +21,6 @@ export const ResumeSection = () => {
           Download resume
         </a>
       </div>
-      <p className="mt-2 text-center text-xs text-neutral-500">
-        You can replace the placeholder resume path in{" "}
-        <code className="rounded bg-neutral-100 px-1.5 py-0.5 text-[11px] text-neutral-700">
-          src/data/siteConfig.ts
-        </code>{" "}
-        with your actual file or external link.
-      </p>
     </Section>
   );
 };

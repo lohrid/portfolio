@@ -78,7 +78,7 @@ export const Hero = () => {
                 with technical teams or prototype myself, while my Tech MBA at
                 NYU Stern sharpens my product and business lens.
               </p>
-              <p className="rounded-2xl bg-neutral-50 px-3 py-2 text-[11px] text-neutral-700">
+              <p>
                 I&apos;m especially excited about AI products where we can turn
                 ambiguous ideas into concrete workflows that users actually come
                 back to.
